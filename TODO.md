@@ -2,9 +2,9 @@
 
 ## Steps to complete:
 - [x] Step 1: Initialize Git repo (git init)
-- [ ] Step 2: Add all files (git add .)
-- [ ] Step 3: Initial commit
-- [ ] Step 4: Add remote origin
-- [ ] Step 5: Set main branch
-- [ ] Step 6: Push to GitHub (git push -u origin main)
+- [x] Step 2: Add all files (git add .)
+- [x] Step 3: Initial commit
+- [x] Step 4: Add remote origin
+- [x] Step 5: Set main branch
+- [ ] Step 6: Push failed - 403 permission denied (felixraj157 lacks access)
 - [ ] Complete: Verify on GitHub
